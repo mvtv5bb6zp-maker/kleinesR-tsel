@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<head>
+    <title>Rätsel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<style>
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #5e7481;
+  color: #222;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  background: white;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+input[type="text"]{
+  background-color: #37454d;
+  color: white;
+  border: none;
+  padding: 4px;
+}
+
+.bestätigen{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 18px;
+  border-radius: 10px;
+  gap: 10px;
+}
+</style>
+<header>
+    <h1>Geschafft! Mal sehen wie schlau du bist</h1>
+</header>
+<button class="bestätigen" onclick="iqberechnen()">Antippen um IQ auszurechnen</button>
+<br>
+<div id="IQ"><b></b></div>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br><div>↓</div><br><br><br>
+<p><b>Ich habe dich lieb♥️♥️♥️</b></p>
+<script>
+function iqberechnen() {
+  const iq = document.getElementById("IQ");
+
+  let dots = 0;
+
+  const interval = setInterval(() => {
+    dots = (dots + 1) % 4;
+
+    let punktText = ".".repeat(dots);
+
+    iq.textContent = "IQ wird berechnet" + punktText;
+  }, 500);
+
+  setTimeout(() => {
+    clearInterval(interval);
+    iq.textContent = "Dein IQ: 162";
+  }, 10000);
+}
+</script>
+</body>
+</html>

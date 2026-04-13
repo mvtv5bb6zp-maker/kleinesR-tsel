@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<head>
+    <title>Rätsel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<style>
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #5e7481;
+  color: #222;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  background: white;
+  padding: 20px;
+  margin-top: 10px;
+}
+
+input[type="text"]{
+  background-color: #37454d;
+  color: white;
+  border: none;
+  padding: 4px;
+}
+
+.bestätigen{
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 18px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+</style>
+<header>
+    <h1>Lvl1/3: Errate die Automarken :)</h1>
+</header>
+  <img src="Mercedes.webp" width="200" ></img><br>
+  <input type="text" id="antwort1">
+  <span id="bestätigung1" style="display: none; color:rgb(0, 224, 0);"><i>✓</i></span>
+  <br><br>
+  <img src="Volkswagen.svg" width="200" ></img><br>
+  <input type="text" id="antwort2">
+  <span id="bestätigung2" style="display: none; color:rgb(0, 224, 0);"><i>✓</i></span>
+  <br><br>
+  <img src="Audi.webp" width="200" ></img><br>
+  <input type="text" id="antwort3">
+  <span id="bestätigung3" style="display: none; color:rgb(0, 224, 0);"><i>✓</i></span>
+  <br><br>
+  <img src="Porsche.png" width="200" ></img><br>
+  <input type="text" id="antwort4">
+  <span id="bestätigung4" style="display: none; color:rgb(0, 224, 0);"><i>✓</i></span>
+  <br><br>
+  <img src="Toyota.jpg" width="200" ></img><br>
+  <input type="text" id="antwort5">
+  <span id="bestätigung5" style="display: none; color:rgb(0, 224, 0);"><i>✓</i></span>
+  <br><br>
+  <img src="Ferrari.png" width="200" ></img><br>
+  <input type="text" id="antwort6">
+  <span id="bestätigung6" style="display: none; color:rgb(0, 224, 0);"><i>✓</i></span>
+  <br><br>
+  <button class="bestätigen" onclick="bestätigen()">bestätigen</button>
+<script>
+  const antwort1 = document.getElementById("antwort1");
+        const bestätigung1 = document.getElementById("bestätigung1");
+        antwort1.addEventListener("input", () =>{
+            if(antwort1.value.trim() === "Mercedes"){
+                bestätigung1.style.display = "inline";
+            } else{
+                bestätigung1.style.display = "none";
+            }
+        });
+  const antwort2 = document.getElementById("antwort2");
+        const bestätigung2 = document.getElementById("bestätigung2");
+        antwort2.addEventListener("input", () =>{
+            if(antwort2.value.trim() === "Volkswagen"){
+                bestätigung2.style.display = "inline";
+            } else{
+                bestätigung2.style.display = "none";
+            }
+        });
+  const antwort3 = document.getElementById("antwort3");
+        const bestätigung3 = document.getElementById("bestätigung3");
+        antwort3.addEventListener("input", () =>{
+            if(antwort3.value.trim() === "Audi"){
+                bestätigung3.style.display = "inline";
+            } else{
+                bestätigung3.style.display = "none";
+            }
+        });
+  const antwort4 = document.getElementById("antwort4");
+        const bestätigung4 = document.getElementById("bestätigung4");
+        antwort4.addEventListener("input", () =>{
+            if(antwort4.value.trim() === "Porsche"){
+                bestätigung4.style.display = "inline";
+            } else{
+                bestätigung4.style.display = "none";
+            }
+        });
+  const antwort5 = document.getElementById("antwort5");
+        const bestätigung5 = document.getElementById("bestätigung5");
+        antwort5.addEventListener("input", () =>{
+            if(antwort5.value.trim() === "Toyota"){
+                bestätigung5.style.display = "inline";
+            } else{
+                bestätigung5.style.display = "none";
+            }
+        });
+  const antwort6 = document.getElementById("antwort6");
+        const bestätigung6 = document.getElementById("bestätigung6");
+        antwort6.addEventListener("input", () =>{
+            if(antwort6.value.trim() === "Ferrari"){
+                bestätigung6.style.display = "inline";
+            } else{
+                bestätigung6.style.display = "none";
+            }
+        });
+  function bestätigen(){
+            if(antwort1.value.trim() === "Mercedes" && antwort2.value.trim() === "Volkswagen"&&
+                antwort3.value.trim() === "Audi"&& antwort4.value.trim() === "Porsche"&&
+                antwort5.value.trim() === "Toyota"&& antwort6.value.trim() === "Ferrari"){
+                  window.location.href = "Flaggen.html";
+            }
+        }
+</script>
+</body>
+</html>
